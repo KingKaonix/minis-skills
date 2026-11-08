@@ -8,14 +8,14 @@ export default function Footer() {
 
   return (
     <footer className="border-t border-white/10 bg-Dark-primary text-white">
-      <div className="shell grid gap-12 py-16 md:grid-cols-2 lg:grid-cols-4">
+      <div className="shell grid gap-10 py-14 md:grid-cols-2 lg:grid-cols-4">
         <div className="lg:col-span-1">
           <Logo light />
-          <p className="mt-4 max-w-xs text-sm leading-6 text-white/50">
+          <p className="mt-3 max-w-xs text-sm leading-6 text-white/50">
             A community catalog of installable skills for your on-device Minis
             agent. Browse, download, and drop them straight into Minis.
           </p>
-          <p className="mt-4 text-xs text-white/35">
+          <p className="mt-3 text-xs text-white/35">
             Community project. Skills keep their original attribution inside
             each package.
           </p>
@@ -23,7 +23,7 @@ export default function Footer() {
 
         <div>
           <h4 className="text-sm font-semibold text-white">Browse</h4>
-          <ul className="mt-4 space-y-2.5 text-sm text-white/50">
+          <ul className="mt-3 space-y-2 text-sm text-white/50">
             <li>
               <Link href="/skills" className="hover:text-primary">
                 All skills
@@ -49,7 +49,7 @@ export default function Footer() {
 
         <div>
           <h4 className="text-sm font-semibold text-white">Popular categories</h4>
-          <ul className="mt-4 space-y-2.5 text-sm text-white/50">
+          <ul className="mt-3 space-y-2 text-sm text-white/50">
             {categories.map((category) => (
               <li key={category.name}>
                 <Link
@@ -68,7 +68,7 @@ export default function Footer() {
 
         <div>
           <h4 className="text-sm font-semibold text-white">Resources</h4>
-          <ul className="mt-4 space-y-2.5 text-sm text-white/50">
+          <ul className="mt-3 space-y-2 text-sm text-white/50">
             <li>
               <a
                 href="https://openminis.app"
@@ -104,7 +104,7 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-white/10">
-        <div className="shell flex flex-col gap-2 py-6 text-xs text-white/35 sm:flex-row sm:items-center sm:justify-between">
+        <div className="shell flex flex-col gap-2 py-5 text-xs text-white/35 sm:flex-row sm:items-center sm:justify-between">
           <p>
             © {new Date().getFullYear()} minisskills. Built for the Minis
             community.

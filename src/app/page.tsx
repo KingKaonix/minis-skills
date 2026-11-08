@@ -17,12 +17,10 @@ export default function HomePage() {
   const categories = getCategories();
   const featured = getFeaturedSkills(6);
 
-  return (
-    <>
-      <Hero skillCount={skills.length} categoryCount={categories.length} />
+  <Hero skillCount={skills.length} categoryCount={categories.length} />
       <Stats skillCount={skills.length} categoryCount={categories.length} />
 
-      <section className="section">
+      <section className="section my-16">
         <div className="shell">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
@@ -81,7 +79,7 @@ export default function HomePage() {
 
       <HowItWorks />
 
-      <section className="pb-20">
+      <section className="pb-16">
         <div className="shell">
           <div className="relative overflow-hidden rounded-3xl bg-Dark-primary px-6 py-14 text-center sm:px-12">
             <div

@@ -32,7 +32,7 @@ export default function Stats({
   ];
 
   return (
-    <section className="border-b border-black/5 bg-grey py-10 dark:border-white/10 dark:bg-darklight/40">
+    <section className="border-b border-black/5 bg-grey py-8 dark:border-white/10 dark:bg-darklight/40">
       <div className="shell grid grid-cols-2 gap-4 md:grid-cols-4">
         {items.map((item) => (
           <div key={item.label} className="flex items-center gap-3">

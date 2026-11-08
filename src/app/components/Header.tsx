@@ -46,10 +46,10 @@ export default function Header() {
           : "border-transparent bg-transparent"
       }`}
     >
-      <div className="shell flex h-16 items-center justify-between gap-4">
+      <div className="shell flex h-14 items-center justify-between gap-5">
         <Logo />
 
-        <nav className="hidden items-center gap-1 md:flex">
+        <nav className="hidden items-center gap-2 md:flex">
           {NAV.map((item) => (
             <Link
               key={item.href}
@@ -65,7 +65,7 @@ export default function Header() {
           ))}
         </nav>
 
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-3">
           <Link
             href="/skills"
             className="hidden h-10 items-center gap-2 rounded-xl border border-black/10 bg-white px-3.5 text-sm font-medium text-black/50 transition-colors hover:border-primary hover:text-primary sm:flex dark:border-white/15 dark:bg-white/5 dark:text-white/50 dark:hover:border-primary dark:hover:text-primary"
@@ -96,13 +96,13 @@ export default function Header() {
       </div>
 
       {open && (
-        <div className="border-t border-black/5 bg-white px-4 pb-6 pt-4 md:hidden dark:border-white/10 dark:bg-darkmode">
-          <nav className="flex flex-col gap-1">
+        <div className="border-t border-black/5 bg-white px-4 pb-5 pt-3 md:hidden dark:border-white/10 dark:bg-darkmode">
+          <nav className="flex flex-col gap-2">
             {NAV.map((item) => (
               <Link
                 key={item.href}
                 href={item.href}
-                className={`rounded-xl px-4 py-3 text-sm font-medium ${
+                className={`rounded-xl px-4 py-2.5 text-sm font-medium ${
                   isActive(item.href)
                     ? "bg-primary/10 text-primary"
                     : "text-black/70 hover:bg-black/5 dark:text-white/70 dark:hover:bg-white/5"
@@ -115,7 +115,7 @@ export default function Header() {
               href="https://github.com/KingKaonix/minis-skills"
               target="_blank"
               rel="noreferrer"
-              className="flex items-center gap-2 rounded-xl px-4 py-3 text-sm font-medium text-black/70 hover:bg-black/5 dark:text-white/70 dark:hover:bg-white/5"
+              className="flex items-center gap-2 rounded-xl px-4 py-2.5 text-sm font-medium text-black/70 hover:bg-black/5 dark:text-white/70 dark:hover:bg-white/5"
             >
               <Github size={16} /> GitHub repository
             </a>

@@ -18,10 +18,10 @@ export default function Hero({
       />
       <div
         aria-hidden
-        className="pointer-events-none absolute -right-40 top-0 -z-10 h-[520px] w-[520px] rounded-full bg-primary/10 blur-3xl"
+        className="pointer-events-none absolute -right-30 top-0 -z-10 h-[380px] w-[380px] rounded-full bg-primary/15 blur-2xl"
       />
 
-      <div className="shell grid items-center gap-14 py-16 sm:py-20 lg:grid-cols-2 lg:py-24">
+      <div className="shell grid items-center gap-12 py-14 sm:py-16 lg:grid-cols-2 lg:py-20">
         <div>
           <span className="eyebrow inline-flex items-center gap-2">
             <Sparkles size={13} /> Open Minis skill directory
@@ -43,7 +43,7 @@ export default function Hero({
             <SearchBar large placeholder="Search skills, tools, workflows…" />
           </div>
 
-          <div className="mt-6 flex flex-wrap items-center gap-3">
+          <div className="mt-4 flex flex-wrap items-center gap-2">
             <Link href="/skills" className="btn-primary">
               Browse all skills <ArrowRight size={16} />
             </Link>
