@@ -17,7 +17,9 @@ export default function HomePage() {
   const categories = getCategories();
   const featured = getFeaturedSkills(6);
 
-  <Hero skillCount={skills.length} categoryCount={categories.length} />
+  return (
+    <>
+      <Hero skillCount={skills.length} categoryCount={categories.length} />
       <Stats skillCount={skills.length} categoryCount={categories.length} />
 
       <section className="section my-16">
