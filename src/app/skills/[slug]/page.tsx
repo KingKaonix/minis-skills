@@ -11,7 +11,14 @@ import {
   Package,
   ShieldCheck,
 } from "lucide-react";
-import { getRelatedSkills, getSkillBySlug } from "@/lib/skills";
+import { getAllSkills, getRelatedSkills, getSkillBySlug } from "@/lib/skills";
+
+export async function generateStaticParams() {
+  const skills = getAllSkills();
+  return skills.map((skill) => ({
+    slug: skill.directory,
+  }));
+}
 import { getPageStats, getSkillStats } from "@/lib/analytics";
 import SkillActions from "../../components/SkillActions";
 import SkillCard from "../../components/SkillCard";
